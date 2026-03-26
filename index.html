@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <!-- displays site properly based on user's device -->
+
+        <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png" />
+
+        <title>Frontend Mentor | QR code component</title>
+
+        <!-- Feel free to remove these styles or customize in your own stylesheet 👍 -->
+        <link
+            href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            :root {
+                /* Colors */
+                --color-slate-900: #1f314f;
+                --color-slate-500: #68778d;
+                --color-slate-300: #d5e1ef;
+                --color-white: #ffffff;
+
+                /* Font Family */
+                --font-primary: 'Outfit', sans-serif;
+
+                /* Font Sizes */
+                --text-preset-1-size: 22px;
+                --text-preset-2-size: 15px;
+
+                /* Line Heights */
+                --text-preset-1-line: 1.2;
+                --text-preset-2-line: 1.4;
+
+                /* Font Weights */
+                --font-bold: 700;
+                --font-regular: 400;
+
+                /* Spacing */
+                --space-500: 40px;
+                --space-300: 24px;
+                --space-200: 16px;
+            }
+
+            body {
+                font-family: var(--font-primary);
+                background: var(--color-slate-300);
+                height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .card {
+                background: var(--color-white);
+                border-radius: 20px;
+                padding: var(--space-200) var(--space-200) var(--space-500);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                max-width: 320px;
+                margin: auto;
+            }
+            .card_image {
+                margin-bottom: var(--space-300);
+                border-radius: 10px;
+                overflow: hidden;
+                max-width: 288px;
+                max-height: 288px;
+            }
+            .card_image img {
+                width: 100%;
+                display: block;
+            }
+            .card_content {
+                padding: 0 var(--space-200);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: var(--space-200);
+                flex-direction: column;
+                text-align: center;
+                max-width: 320px;
+                max-height: 499px;
+            }
+            .card_content h2 {
+                font-size: var(--text-preset-1-size);
+                font-weight: var(--font-bold);
+                color: var(--color-slate-900);
+                line-height: var(--text-preset-1-line);
+            }
+            .card_content p {
+                font-size: var(--text-preset-2-size);
+                font-weight: var(--font-regular);
+                color: var(--color-slate-500);
+                line-height: var(--text-preset-2-line);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <div class="card_image">
+                <img src="/images/image-qr-code.png" alt="QR code" />
+            </div>
+            <div class="card_content">
+                <h2>Improve your front-end skills by building projects</h2>
+                <p>
+                    Scan the QR code to visit Frontend Mentor and take your coding skills to the
+                    next level
+                </p>
+            </div>
+        </div>
+    </body>
+</html>
